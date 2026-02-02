@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+}
+
+body {
+    @apply bg-gray-50 text-gray-900;
+}
+
+/* Print Styles - Hide Navigation */
+@media print {
+    nav, aside, .sidebar, .navbar {
+        display: none !important;
+    }
+    
+    body {
+        background: white !important;
+    }
+    
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+    
+    /* Position footer at bottom of page */
+    @page {
+        margin: 2cm 1.5cm;
+    }
+    
+    .print\:fixed {
+        position: fixed !important;
+    }
+    
+    .print\:bottom-0 {
+        bottom: 0 !important;
+    }
+    
+    .print\:left-0 {
+        left: 0 !important;
+    }
+    
+    .print\:right-0 {
+        right: 0 !important;
+    }
+}
